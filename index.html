@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Propinas - Cloud App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Calculadora de Propina</h2>
+    <p>Actividad de Sistemas Distribuidos - Cloud Computing.</p>
+    
+    <label for="bill">Monto total de la cuenta ($):</label>
+    <input type="number" id="bill" placeholder="Ej. 50" min="0">
+
+    <label for="tip">Porcentaje de propina (%):</label>
+    <select id="tip">
+      <option value="10">10% - Normal</option>
+      <option value="15" selected>15% - Bueno</option>
+      <option value="20">20% - Excelente</option>
+    </select>
+
+    <label for="people">Número de personas:</label>
+    <input type="number" id="people" value="1" min="1">
+
+    <button id="calculate-btn">Calcular Total</button>
+
+    <div id="result" class="result-box hidden">
+      <p>Propina total: <strong id="tip-amount">$0.00</strong></p>
+      <p>Total a pagar: <strong id="total-amount">$0.00</strong></p>
+      <p>Monto por persona: <strong id="per-person">$0.00</strong></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
